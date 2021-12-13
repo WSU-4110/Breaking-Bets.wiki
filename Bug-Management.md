@@ -1,4 +1,3 @@
-# Bug Management
 ### This is our Bug Management page. The Bug column links to the created Issue, Open/Closed is the status of the bug, Member is the team member that was assigned to the bug.
 
 |Bug   |  Open/Closed | Member |
